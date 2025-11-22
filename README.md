@@ -130,3 +130,7 @@ Fullstack_v2/
 │       └── index.js        # Ponto de entrada React
 │
 └── README.md               # Documentação do projeto
+
+```
+<img width="1880" height="878" alt="image" src="https://github.com/user-attachments/assets/fdf9deda-f6cb-4372-af60-8a742176959f" />
+
